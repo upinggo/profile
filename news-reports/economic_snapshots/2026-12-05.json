@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-05 09:02:31",
+  "snapshot_time": "2026-12-05 18:51:54",
   "a_stock": {
     "沪深300": {
       "symbol": "sh000300",
@@ -86,7 +86,7 @@
   "us_stock": {
     "纳斯达克100": {
       "symbol": "^NDX",
-      "price": 26895.3867,
+      "price": 26895.3906,
       "prev_close": 27610.9902,
       "change_pct": -2.59,
       "as_of": "2026-12-04"
@@ -116,39 +116,43 @@
   "commodities": {
     "黄金": {
       "symbol": "GC=F",
-      "price": 3820.1001,
+      "price": 3783.3,
       "prev_close": 3770.8999,
-      "change_pct": 1.3,
+      "change_pct": 0.33,
       "as_of": "2026-12-04"
     },
     "原油WTI": {
       "symbol": "CL=F",
-      "price": 83.07,
+      "price": 83.15,
       "prev_close": 84.36,
-      "change_pct": -1.53,
+      "change_pct": -1.43,
       "as_of": "2026-12-04"
     },
     "比特币": {
       "symbol": "BTC-USD",
-      "price": 43897.1914,
-      "prev_close": 52760.8906,
-      "change_pct": -16.8,
+      "price": 43520.9297,
+      "prev_close": 45358.2891,
+      "change_pct": -4.05,
       "as_of": "2026-12-05"
     }
   },
   "fx": {
     "美元人民币现金": {
       "symbol": "CNY=X",
-      "price": 6.66,
-      "prev_close": 6.6606,
-      "change_pct": -0.01,
-      "as_of": "2026-12-04"
+      "price": 6.6693,
+      "prev_close": 6.66,
+      "change_pct": 0.14,
+      "as_of": "2026-12-05"
     }
   },
-  "china_macro": {},
+  "china_macro": {
+    "PMI制造业": {
+      "value": 49.4,
+      "as_of": "2025-08-31"
+    }
+  },
   "fetch_errors": [
     "[宏观-CPI同比] 超时（>10.0s）",
-    "[宏观-PMI制造业] 超时（>10.0s）",
     "[宏观-M2同比] 超时（>10.0s）"
   ],
   "sources_used": [
