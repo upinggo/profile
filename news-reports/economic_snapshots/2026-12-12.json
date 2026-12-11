@@ -1,0 +1,159 @@
+{
+  "snapshot_time": "2026-12-12 07:41:01",
+  "a_stock": {
+    "沪深300": {
+      "symbol": "sh000300",
+      "price": 3989.75,
+      "prev_close": 4016.95,
+      "change_pct": -0.68,
+      "as_of": "20261211161409"
+    },
+    "中证500": {
+      "symbol": "sh000905",
+      "price": 6486.88,
+      "prev_close": 6561.45,
+      "change_pct": -1.14,
+      "as_of": "20261211161409"
+    },
+    "中证1000": {
+      "symbol": "sh000852",
+      "price": 6135.91,
+      "prev_close": 6188.1,
+      "change_pct": -0.84,
+      "as_of": "20261211161427"
+    }
+  },
+  "a_stock_industry": {
+    "半导体": {
+      "symbol": "sh000827",
+      "price": 1331.51,
+      "prev_close": 1332.67,
+      "change_pct": -0.09,
+      "as_of": "20261211161421"
+    },
+    "新能源车": {
+      "symbol": "sz399976",
+      "price": 2844.19,
+      "prev_close": 2835.85,
+      "change_pct": 0.29,
+      "as_of": "20261211161409"
+    },
+    "消费": {
+      "symbol": "sh000932",
+      "price": 14000.88,
+      "prev_close": 14004.61,
+      "change_pct": -0.03,
+      "as_of": "20261211161415"
+    },
+    "医药": {
+      "symbol": "sh000933",
+      "price": 7833.89,
+      "prev_close": 7832.07,
+      "change_pct": 0.02,
+      "as_of": "20261211161415"
+    },
+    "银行": {
+      "symbol": "sh000934",
+      "price": 5757.08,
+      "prev_close": 5777.52,
+      "change_pct": -0.35,
+      "as_of": "20261211161415"
+    },
+    "高股息红利": {
+      "symbol": "sh000922",
+      "price": 5512.22,
+      "prev_close": 5518.56,
+      "change_pct": -0.11,
+      "as_of": "20261211161449"
+    }
+  },
+  "hk_stock": {
+    "恒生科技": {
+      "symbol": "hkHSTECH",
+      "price": 3560.25,
+      "prev_close": 3549.1,
+      "change_pct": 0.31,
+      "as_of": "2026/12/11 16:08:58"
+    },
+    "港股高股息": {
+      "symbol": "hkHSCEI",
+      "price": 7533.42,
+      "prev_close": 7541.41,
+      "change_pct": -0.11,
+      "as_of": "2026/12/11 16:08:58"
+    }
+  },
+  "us_stock": {
+    "纳斯达克100": {
+      "symbol": "^NDX",
+      "price": 26312.8457,
+      "prev_close": 25980.1191,
+      "change_pct": 1.28,
+      "as_of": "2026-12-11"
+    },
+    "标普500": {
+      "symbol": "^GSPC",
+      "price": 7066.1699,
+      "prev_close": 7046.5698,
+      "change_pct": 0.28,
+      "as_of": "2026-12-11"
+    }
+  },
+  "bonds": {
+    "中国国债10Y": {
+      "yield_pct": 1.5173,
+      "as_of": "2026-12-11"
+    },
+    "美国国债10Y": {
+      "symbol": "^TNX",
+      "price": 4.883,
+      "prev_close": 4.929,
+      "change_pct": -0.93,
+      "as_of": "2026-12-11",
+      "yield_pct": 0.488
+    }
+  },
+  "commodities": {
+    "黄金": {
+      "symbol": "GC=F",
+      "price": 3753.3999,
+      "prev_close": 3745.8,
+      "change_pct": 0.2,
+      "as_of": "2026-12-11"
+    },
+    "原油WTI": {
+      "symbol": "CL=F",
+      "price": 76.95,
+      "prev_close": 81.91,
+      "change_pct": -6.06,
+      "as_of": "2026-12-11"
+    },
+    "比特币": {
+      "symbol": "BTC-USD",
+      "price": 46870.3789,
+      "prev_close": 46876.6289,
+      "change_pct": -0.01,
+      "as_of": "2026-12-11"
+    }
+  },
+  "fx": {
+    "美元人民币现金": {
+      "symbol": "CNY=X",
+      "price": 6.6803,
+      "prev_close": 6.6739,
+      "change_pct": 0.1,
+      "as_of": "2026-12-11"
+    }
+  },
+  "china_macro": {},
+  "fetch_errors": [
+    "[宏观-CPI同比] 超时（>10.0s）",
+    "[宏观-PMI制造业] 超时（>10.0s）",
+    "[宏观-M2同比] 超时（>10.0s）"
+  ],
+  "sources_used": [
+    "tencent",
+    "akshare",
+    "yfinance"
+  ]
+}
