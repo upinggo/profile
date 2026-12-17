@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-18 00:40:22",
+  "snapshot_time": "2026-12-18 06:12:41",
   "a_stock": {
     "沪深300": {
       "symbol": "sh000300",
@@ -86,16 +86,16 @@
   "us_stock": {
     "纳斯达克100": {
       "symbol": "^NDX",
-      "price": 27232.8809,
+      "price": 27406.2949,
       "prev_close": 26252.6797,
-      "change_pct": 3.73,
+      "change_pct": 4.39,
       "as_of": "2026-12-17"
     },
     "标普500": {
       "symbol": "^GSPC",
-      "price": 7163.04,
+      "price": 7196.6001,
       "prev_close": 6974.0801,
-      "change_pct": 2.71,
+      "change_pct": 3.19,
       "as_of": "2026-12-17"
     }
   },
@@ -106,9 +106,9 @@
     },
     "美国国债10Y": {
       "symbol": "^TNX",
-      "price": 4.973,
+      "price": 4.971,
       "prev_close": 4.895,
-      "change_pct": 1.59,
+      "change_pct": 1.55,
       "as_of": "2026-12-17",
       "yield_pct": 0.497
     }
@@ -116,32 +116,32 @@
   "commodities": {
     "黄金": {
       "symbol": "GC=F",
-      "price": 3694.2,
+      "price": 3714.2,
       "prev_close": 3638.8,
-      "change_pct": 1.52,
+      "change_pct": 2.07,
       "as_of": "2026-12-17"
     },
     "原油WTI": {
       "symbol": "CL=F",
-      "price": 81.07,
+      "price": 80.64,
       "prev_close": 78.34,
-      "change_pct": 3.48,
+      "change_pct": 2.94,
       "as_of": "2026-12-17"
     },
     "比特币": {
       "symbol": "BTC-USD",
-      "price": 45649.8086,
+      "price": 45767.3086,
       "prev_close": 43988.5391,
-      "change_pct": 3.78,
+      "change_pct": 4.04,
       "as_of": "2026-12-17"
     }
   },
   "fx": {
     "美元人民币现金": {
       "symbol": "CNY=X",
-      "price": 6.6965,
+      "price": 6.6975,
       "prev_close": 6.7004,
-      "change_pct": -0.06,
+      "change_pct": -0.04,
       "as_of": "2026-12-17"
     }
   },
