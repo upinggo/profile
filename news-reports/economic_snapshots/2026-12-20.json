@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-20 02:36:54",
+  "snapshot_time": "2026-12-20 07:08:39",
   "a_stock": {
     "沪深300": {
       "symbol": "sh000300",
@@ -130,9 +130,9 @@
     },
     "比特币": {
       "symbol": "BTC-USD",
-      "price": 46763.25,
+      "price": 47159.3281,
       "prev_close": 45702.8281,
-      "change_pct": 2.32,
+      "change_pct": 3.19,
       "as_of": "2026-12-19"
     }
   },
