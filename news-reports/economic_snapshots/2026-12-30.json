@@ -1,86 +1,86 @@
 {
-  "snapshot_time": "2026-12-30 10:45:47",
+  "snapshot_time": "2026-12-30 19:58:31",
   "a_stock": {
     "沪深300": {
       "symbol": "sh000300",
-      "price": 3916.93,
+      "price": 3950.52,
       "prev_close": 3912.01,
-      "change_pct": 0.13,
-      "as_of": "20261230104545"
+      "change_pct": 0.98,
+      "as_of": "20261230161409"
     },
     "中证500": {
       "symbol": "sh000905",
-      "price": 6249.68,
+      "price": 6311.39,
       "prev_close": 6316.01,
-      "change_pct": -1.05,
-      "as_of": "20261230104545"
+      "change_pct": -0.07,
+      "as_of": "20261230161409"
     },
     "中证1000": {
       "symbol": "sh000852",
-      "price": 5825.7,
+      "price": 5879.39,
       "prev_close": 5933.72,
-      "change_pct": -1.82,
-      "as_of": "20261230104545"
+      "change_pct": -0.92,
+      "as_of": "20261230161427"
     }
   },
   "a_stock_industry": {
     "半导体": {
       "symbol": "sh000827",
-      "price": 1301.17,
+      "price": 1311.67,
       "prev_close": 1295.03,
-      "change_pct": 0.47,
-      "as_of": "20261230104545"
+      "change_pct": 1.28,
+      "as_of": "20261230161421"
     },
     "新能源车": {
       "symbol": "sz399976",
-      "price": 2852.76,
+      "price": 2886.85,
       "prev_close": 2834.26,
-      "change_pct": 0.65,
-      "as_of": "20261230104542"
+      "change_pct": 1.86,
+      "as_of": "20261230161406"
     },
     "消费": {
       "symbol": "sh000932",
-      "price": 13618.03,
+      "price": 13668.01,
       "prev_close": 13523.36,
-      "change_pct": 0.7,
-      "as_of": "20261230104545"
+      "change_pct": 1.07,
+      "as_of": "20261230161415"
     },
     "医药": {
       "symbol": "sh000933",
-      "price": 7626.25,
+      "price": 7682.53,
       "prev_close": 7626.46,
-      "change_pct": -0.0,
-      "as_of": "20261230104545"
+      "change_pct": 0.74,
+      "as_of": "20261230161415"
     },
     "银行": {
       "symbol": "sh000934",
-      "price": 5866.79,
+      "price": 5883.54,
       "prev_close": 5827.01,
-      "change_pct": 0.68,
-      "as_of": "20261230104545"
+      "change_pct": 0.97,
+      "as_of": "20261230161415"
     },
     "高股息红利": {
       "symbol": "sh000922",
-      "price": 5623.01,
+      "price": 5667.06,
       "prev_close": 5597.65,
-      "change_pct": 0.45,
-      "as_of": "20261230104533"
+      "change_pct": 1.24,
+      "as_of": "20261230161448"
     }
   },
   "hk_stock": {
     "恒生科技": {
       "symbol": "hkHSTECH",
-      "price": 3548.18,
+      "price": 3525.4,
       "prev_close": 3512.56,
-      "change_pct": 1.01,
-      "as_of": "2026/12/30 10:30:44"
+      "change_pct": 0.37,
+      "as_of": "2026/12/30 16:09:10"
     },
     "港股高股息": {
       "symbol": "hkHSCEI",
-      "price": 7739.17,
+      "price": 7732.12,
       "prev_close": 7646.54,
-      "change_pct": 1.21,
-      "as_of": "2026/12/30 10:30:44"
+      "change_pct": 1.12,
+      "as_of": "2026/12/30 16:09:10"
     }
   },
   "us_stock": {
@@ -101,8 +101,8 @@
   },
   "bonds": {
     "中国国债10Y": {
-      "yield_pct": 1.5313,
-      "as_of": "2026-12-29"
+      "yield_pct": 1.5589,
+      "as_of": "2026-12-30"
     },
     "美国国债10Y": {
       "symbol": "^TNX",
@@ -116,32 +116,32 @@
   "commodities": {
     "黄金": {
       "symbol": "GC=F",
-      "price": 3562.1001,
-      "prev_close": 3603.1001,
-      "change_pct": -1.14,
-      "as_of": "2026-12-29"
+      "price": 3549.2,
+      "prev_close": 3564.2,
+      "change_pct": -0.42,
+      "as_of": "2026-12-30"
     },
     "原油WTI": {
       "symbol": "CL=F",
-      "price": 78.24,
-      "prev_close": 79.89,
-      "change_pct": -2.07,
-      "as_of": "2026-12-29"
+      "price": 76.85,
+      "prev_close": 78.93,
+      "change_pct": -2.64,
+      "as_of": "2026-12-30"
     },
     "比特币": {
       "symbol": "BTC-USD",
-      "price": 48023.3086,
-      "prev_close": 48965.0312,
-      "change_pct": -1.92,
+      "price": 48623.6719,
+      "prev_close": 48033.0781,
+      "change_pct": 1.23,
       "as_of": "2026-12-30"
     }
   },
   "fx": {
     "美元人民币现金": {
       "symbol": "CNY=X",
-      "price": 6.6635,
+      "price": 6.6519,
       "prev_close": 6.7052,
-      "change_pct": -0.62,
+      "change_pct": -0.79,
       "as_of": "2026-12-30"
     }
   },
