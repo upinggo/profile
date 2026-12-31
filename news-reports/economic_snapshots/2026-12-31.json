@@ -1,92 +1,92 @@
 {
-  "snapshot_time": "2026-12-31 09:06:39",
+  "snapshot_time": "2026-12-31 17:32:56",
   "a_stock": {
     "沪深300": {
       "symbol": "sh000300",
-      "price": 3950.52,
-      "prev_close": 3912.01,
-      "change_pct": 0.98,
-      "as_of": "20261230161409"
+      "price": 3985.8,
+      "prev_close": 3950.52,
+      "change_pct": 0.89,
+      "as_of": "20261231161409"
     },
     "中证500": {
       "symbol": "sh000905",
-      "price": 6311.39,
-      "prev_close": 6316.01,
-      "change_pct": -0.07,
-      "as_of": "20261230161409"
+      "price": 6444.33,
+      "prev_close": 6311.39,
+      "change_pct": 2.11,
+      "as_of": "20261231161409"
     },
     "中证1000": {
       "symbol": "sh000852",
-      "price": 5879.39,
-      "prev_close": 5933.72,
-      "change_pct": -0.92,
-      "as_of": "20261230161427"
+      "price": 6007.67,
+      "prev_close": 5879.39,
+      "change_pct": 2.18,
+      "as_of": "20261231161427"
     }
   },
   "a_stock_industry": {
     "半导体": {
       "symbol": "sh000827",
-      "price": 1311.67,
-      "prev_close": 1295.03,
-      "change_pct": 1.28,
-      "as_of": "20261230161421"
+      "price": 1326.9,
+      "prev_close": 1311.67,
+      "change_pct": 1.16,
+      "as_of": "20261231161421"
     },
     "新能源车": {
       "symbol": "sz399976",
-      "price": 2886.85,
-      "prev_close": 2834.26,
-      "change_pct": 1.86,
-      "as_of": "20261230161406"
+      "price": 2943.55,
+      "prev_close": 2886.85,
+      "change_pct": 1.96,
+      "as_of": "20261231161445"
     },
     "消费": {
       "symbol": "sh000932",
-      "price": 13668.01,
-      "prev_close": 13523.36,
-      "change_pct": 1.07,
-      "as_of": "20261230161415"
+      "price": 13713.45,
+      "prev_close": 13668.01,
+      "change_pct": 0.33,
+      "as_of": "20261231161415"
     },
     "医药": {
       "symbol": "sh000933",
-      "price": 7682.53,
-      "prev_close": 7626.46,
-      "change_pct": 0.74,
-      "as_of": "20261230161415"
+      "price": 7787.08,
+      "prev_close": 7682.53,
+      "change_pct": 1.36,
+      "as_of": "20261231161415"
     },
     "银行": {
       "symbol": "sh000934",
-      "price": 5883.54,
-      "prev_close": 5827.01,
-      "change_pct": 0.97,
-      "as_of": "20261230161415"
+      "price": 5846.45,
+      "prev_close": 5883.54,
+      "change_pct": -0.63,
+      "as_of": "20261231161415"
     },
     "高股息红利": {
       "symbol": "sh000922",
-      "price": 5667.06,
-      "prev_close": 5597.65,
-      "change_pct": 1.24,
-      "as_of": "20261230161448"
+      "price": 5639.17,
+      "prev_close": 5667.06,
+      "change_pct": -0.49,
+      "as_of": "20261231161446"
     }
   },
   "hk_stock": {
     "恒生科技": {
       "symbol": "hkHSTECH",
-      "price": 3525.4,
-      "prev_close": 3512.56,
-      "change_pct": 0.37,
-      "as_of": "2026/12/30 16:09:10"
+      "price": 3528.55,
+      "prev_close": 3525.4,
+      "change_pct": 0.09,
+      "as_of": "2026/12/31 11:59:59"
     },
     "港股高股息": {
       "symbol": "hkHSCEI",
-      "price": 7732.12,
-      "prev_close": 7646.54,
-      "change_pct": 1.12,
-      "as_of": "2026/12/30 16:09:10"
+      "price": 7753.47,
+      "prev_close": 7732.12,
+      "change_pct": 0.28,
+      "as_of": "2026/12/31 11:59:59"
     }
   },
   "us_stock": {
     "纳斯达克100": {
       "symbol": "^NDX",
-      "price": 27555.1836,
+      "price": 27555.1797,
       "prev_close": 27755.7695,
       "change_pct": -0.72,
       "as_of": "2026-12-30"
@@ -116,19 +116,19 @@
   "commodities": {
     "比特币": {
       "symbol": "BTC-USD",
-      "price": 51423.4805,
-      "prev_close": 48033.0781,
-      "change_pct": 7.06,
+      "price": 50747.0391,
+      "prev_close": 49938.2031,
+      "change_pct": 1.62,
       "as_of": "2026-12-31"
     }
   },
   "fx": {
     "美元人民币现金": {
       "symbol": "CNY=X",
-      "price": 6.7052,
+      "price": 6.6662,
       "prev_close": 6.7052,
-      "change_pct": 0.0,
-      "as_of": "2026-12-30"
+      "change_pct": -0.58,
+      "as_of": "2026-12-31"
     }
   },
   "china_macro": {
