@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2027-01-02 07:49:11",
+  "snapshot_time": "2027-01-02 14:39:56",
   "a_stock": {
     "沪深300": {
       "symbol": "sh000300",
@@ -116,19 +116,19 @@
   "commodities": {
     "比特币": {
       "symbol": "BTC-USD",
-      "price": 47349.1406,
+      "price": 46859.2109,
       "prev_close": 49323.1875,
-      "change_pct": -4.0,
-      "as_of": "2027-01-01"
+      "change_pct": -5.0,
+      "as_of": "2027-01-02"
     }
   },
   "fx": {
     "美元人民币现金": {
       "symbol": "CNY=X",
-      "price": 6.6543,
+      "price": 6.665,
       "prev_close": 6.7052,
-      "change_pct": -0.76,
-      "as_of": "2027-01-01"
+      "change_pct": -0.6,
+      "as_of": "2027-01-02"
     }
   },
   "china_macro": {},
